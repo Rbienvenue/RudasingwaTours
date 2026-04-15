@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – </title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <div class="greeting-bar" id="greetingBar">Welcome!</div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span
+          class="logo-icon">🌿</span><span>Rudasingwa<strong>Tours</strong></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <h1>Contact Us</h1>
+    <p>Plan your Rwanda adventure — our team is ready to help you every step of the way.</p>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info-block fade-in">
+          <h2 style="font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:8px;color:var(--text)">Get In
+            Touch</h2>
+          <p style="color:var(--text-light);margin-bottom:28px;">Have a question or want to plan a trip? We'd love to
+            hear from you. Fill in the form or reach out directly.</p>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Our Office</h4>
+              <p>KG 11 Ave, Kigali City Centre<br>Kigali, Rwanda</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+250 790 233 383</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>info@rudasingwatours.rw<br>bookings@rudasingwatours.rw</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Mon – Fri: 8:00 AM – 6:00 PM<br>Sat: 9:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div style="margin-top:20px;">
+            <h4 style="color:var(--text);margin-bottom:14px;font-weight:700;">Follow Us</h4>
+            <div class="social-links" style="justify-content:flex-start;">
+              <a href="#" style="background:var(--green);"><i class="fab fa-facebook"></i></a>
+              <a href="#" style="background:var(--green);"><i class="fab fa-instagram"></i></a>
+              <a href="#" style="background:var(--green);"><i class="fab fa-twitter"></i></a>
+              <a href="#" style="background:var(--green);"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form fade-in">
+          <h3>Send Us a Message</h3>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Full Name *</label>
+                <input type="text" id="cName" name="name" placeholder="e.g. Amina Uwimana" />
+                <span class="error-msg" id="nameError">Please enter your full name (at least 2 characters).</span>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email Address *</label>
+                <input type="email" id="cEmail" name="email" placeholder="e.g. amina@email.com" />
+                <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cPhone">Phone Number</label>
+              <input type="tel" id="cPhone" name="phone" placeholder="+250 788 000 000" />
+            </div>
+
+            <div class="form-group">
+              <label for="cSubject">Subject *</label>
+              <input type="text" id="cSubject" name="subject" placeholder="e.g. Gorilla Trekking Inquiry" />
+              <span class="error-msg" id="subjectError">Please enter a subject (at least 3 characters).</span>
+            </div>
+
+            <div class="form-group">
+              <label for="cService">Experience of Interest</label>
+              <select id="cService" name="service">
+                <option value="">-- Select an experience --</option>
+                <option>Gorilla Trekking</option>
+                <option>Akagera Safari</option>
+                <option>Lake Kivu Escape</option>
+                <option>Nyungwe Forest</option>
+                <option>Kigali City Tour</option>
+                <option>Cultural Immersion</option>
+                <option>Custom Package</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="cMessage">Your Message *</label>
+              <textarea id="cMessage" name="message"
+                placeholder="Tell us about your travel plans, group size, dates, and any special requirements..."></textarea>
+              <span class="error-msg" id="messageError">Please enter a message (at least 10 characters).</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+
+            <div class="success-banner" id="formSuccess">
+              ✅ Thank you! Your message has been sent. We'll get back to you within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <div style="background:var(--card-bg);padding:48px 24px;text-align:center;border-top:1px solid rgba(0,0,0,0.07);">
+    <div class="container">
+      <div
+        style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--green);">
+        <i class="fas fa-map-marked-alt" style="font-size:3rem;"></i>
+        <div style="text-align:left;">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:6px;">Find Us in Kigali</h3>
+          <p style="color:var(--text-light);">KG 11 Ave, Kigali City Centre, Rwanda</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-primary"
+            style="margin-top:12px;font-size:0.85rem;padding:10px 20px;">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><span class="logo-icon">🌿</span><span>Rudasingwa<strong>Tours</strong></span></div>
+        <p>Promoting sustainable and authentic tourism.</p>
+        <div class="social-links"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i
+              class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Experiences</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#">Gorilla Trekking</a></li>
+          <li><a href="#">Safari</a></li>
+          <li><a href="#">Lake Kivu</a></li>
+          <li><a href="#">Cultural Tours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i>Kigali, Rwanda</li>
+          <li><i class="fas fa-phone"></i>+250 788 000 000</li>
+          <li><i class="fas fa-envelope"></i>info@rudasingwatours.rw</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rudasingwa Tours. Rwanda Polytechnic – Musanze College.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal"><button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

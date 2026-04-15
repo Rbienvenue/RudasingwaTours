@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Rwanda – Discover the Land of a Thousand Hills</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌿</span>
+        <span>Rudasingwa<strong>Tours</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="slide active"
+        style="background-image:url('https://images.pexels.com/photos/31466706/pexels-photo-31466706.jpeg')"></div>
+      <div class="slide"
+        style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1600')"></div>
+      <div class="slide"
+        style="background-image:url('https://images.pexels.com/photos/36653830/pexels-photo-36653830.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Welcome to Rwanda</p>
+      <h1>Discover the <em>Land of a Thousand Hills</em></h1>
+      <p class="hero-sub">Gorillas, culture, scenic lakes and warm hearts — Rwanda awaits you.</p>
+      <div class="hero-btns">
+        <a href="services.html" class="btn btn-primary">Explore Experiences</a>
+        <a href="contact.html" class="btn btn-outline">Plan Your Trip</a>
+      </div>
+    </div>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+    <div class="hero-clock" id="heroClock"></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="stat"><span class="stat-num">1,000+</span><span>Hills & Volcanoes</span></div>
+    <div class="stat"><span class="stat-num">700+</span><span>Mountain Gorillas</span></div>
+    <div class="stat"><span class="stat-num">3</span><span>National Parks</span></div>
+    <div class="stat"><span class="stat-num">26</span><span>Districts to Explore</span></div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="section highlights">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Why Rwanda?</p>
+        <h2>Unforgettable Experiences</h2>
+        <p>From lush rainforests to vibrant city life — every corner tells a story.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-img"
+            style="background-image:url('https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600')"></div>
+          <div class="card-body">
+            <i class="fas fa-paw card-icon"></i>
+            <h3>Gorilla Trekking</h3>
+            <p>Trek through Volcanoes National Park to encounter mountain gorillas in their natural habitat — a
+              once-in-a-lifetime experience.</p>
+            <a href="services.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img"
+            style="background-image:url('https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=600')"></div>
+          <div class="card-body">
+            <i class="fas fa-water card-icon"></i>
+            <h3>Lake Kivu</h3>
+            <p>Relax on the shores of one of Africa's Great Rift Valley lakes — crystal waters, island hopping, and
+              breathtaking sunsets.</p>
+            <a href="services.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img"
+            style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600')"></div>
+          <div class="card-body">
+            <i class="fas fa-palette card-icon"></i>
+            <h3>Culture & Arts</h3>
+            <p>Explore Kigali's museums, traditional Intore dance, and vibrant art scene that reflects Rwanda's
+              remarkable renaissance.</p>
+            <a href="services.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED DESTINATION -->
+  <section class="section featured-dest">
+    <div class="container featured-inner">
+      <div class="featured-text">
+        <p class="section-tag">Featured Destination</p>
+        <h2>Kigali — Africa's Cleanest City</h2>
+        <p>The capital city of Rwanda is a dynamic, fast-growing metropolis known for its cleanliness, safety, and
+          thriving culture. Walk through the Genocide Memorial, explore bustling Nyamirambo, or dine at world-class
+          restaurants.</p>
+        <ul class="feature-list">
+          <li><i class="fas fa-check-circle"></i> Kigali Genocide Memorial</li>
+          <li><i class="fas fa-check-circle"></i> Kimironko Market</li>
+          <li><i class="fas fa-check-circle"></i> Inema Arts Center</li>
+          <li><i class="fas fa-check-circle"></i> Nyungwe Forest nearby</li>
+        </ul>
+        <a href="about.html" class="btn btn-primary">Discover More</a>
+      </div>
+      <div class="featured-img">
+        <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=700" alt="Kigali City" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Traveller Stories</p>
+        <h2>What Visitors Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"Gorilla trekking in Rwanda was the most profound wildlife experience of my life. The guides were
+            incredible and the forest was magical."</p>
+          <div class="t-author"><strong>Sarah M.</strong> – USA</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="testimonial-card">
+          <p>"Kigali surprised me completely — clean streets, friendly people, amazing food. Rwanda is the future of
+            African tourism."</p>
+          <div class="t-author"><strong>James K.</strong> – UK</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="testimonial-card">
+          <p>"Lake Kivu was absolutely stunning. We spent three days island-hopping and it felt like paradise. Rwanda
+            stole my heart."</p>
+          <div class="t-author"><strong>Amina D.</strong> – France</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container newsletter-inner">
+      <div>
+        <h2>Stay Updated on Rwanda</h2>
+        <p>Subscribe to our newsletter for travel tips, news and exclusive offers.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="nlEmail" placeholder="Enter your email address" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><span class="logo-icon">🌿</span><span>Rudasingwa<strong>Tours</strong></span></div>
+        <p>Promoting sustainable and authentic tourism across the Land of a Thousand Hills.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Rwanda</a></li>
+          <li><a href="services.html">Experiences</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#">Gorilla Trekking</a></li>
+          <li><a href="#">Cultural Tours</a></li>
+          <li><a href="#">Safari & Wildlife</a></li>
+          <li><a href="#">Lake Kivu</a></li>
+          <li><a href="#">City Tours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</li>
+          <li><i class="fas fa-phone"></i> +250 790 233 383</li>
+          <li><i class="fas fa-envelope"></i> info@RudasingwaTours.rw</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 RudasingwaTours. Designed for Rwanda Polytechnic – Musanze College. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

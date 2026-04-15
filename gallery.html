@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery – rudasingwatours</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="" type="image/x-icon">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <div class="greeting-bar" id="greetingBar">Welcome!</div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span
+          class="logo-icon">🌿</span><span>Rudasingwa<strong>Tours</strong></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Experiences</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <h1>Photo Gallery</h1>
+    <p>A visual journey through Rwanda's landscapes, wildlife, and culture.</p>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="culture">Culture</button>
+        <button class="filter-btn" data-filter="city">Kigali</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item" data-category="wildlife" data-caption="Mountain Gorilla – Volcanoes National Park">
+          <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600" alt="Mountain Gorilla" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="landscape" data-caption="The rolling green hills of Rwanda">
+          <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=600" alt="Green Hills" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="city" data-caption="Kigali – Africa's Cleanest City">
+          <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=600" alt="Kigali" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="wildlife" data-caption="Safari in Akagera National Park">
+          <img
+            src="https://images.pexels.com/photos/21140796/pexels-photo-21140796.jpeg?_gl=1*1jr92to*_ga*MTQ4MzQyNTQxNC4xNzc2MjU3MjQ3*_ga_8JE65Q40S6*czE3NzYyNTcyNDYkbzEkZzEkdDE3NzYyNTc0NDUkajU3JGwwJGgw"
+            alt="Safari" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="landscape" data-caption="Lake Kivu at Sunset">
+          <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=600" alt="Lake Kivu" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="culture" data-caption="Traditional Rwandan Basket Weaving">
+          <img src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=600" alt="Culture" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="landscape" data-caption="Nyungwe Forest – Canopy Walkway">
+          <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=600" alt="Nyungwe Forest" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="wildlife" data-caption="Chimpanzees in Nyungwe Forest">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600" alt="Chimpanzees" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="city" data-caption="Kigali Convention Centre">
+          <img
+            src="https://media.istockphoto.com/id/521342537/photo/kigali-convention-centre.webp?a=1&b=1&s=612x612&w=0&k=20&c=x4xPGBC7l5vc9wSYIKrAAWXa_ReXYCvD9kBMg7Ah68s="
+            alt="Kigali Convention Centre" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="culture" data-caption="Intore Traditional Dance Performance">
+          <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600" alt="Intore Dance" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="landscape" data-caption="Sunrise Over Rwanda's Hills">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="Sunrise" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item" data-category="wildlife" data-caption="Golden Monkeys – Volcanoes National Park">
+          <img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=600" alt="Golden Monkeys" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><span class="logo-icon">🌿</span><span>Rudasingwa<strong>Tours</strong></span></div>
+        <p>Promoting sustainable and authentic tourism.</p>
+        <div class="social-links"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i
+              class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Experiences</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#">Gorilla Trekking</a></li>
+          <li><a href="#">Safari</a></li>
+          <li><a href="#">Lake Kivu</a></li>
+          <li><a href="#">Cultural Tours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i>Kigali, Rwanda</li>
+          <li><i class="fas fa-phone"></i>+250 790 233 383</li>
+          <li><i class="fas fa-envelope"></i>info@rudasingwatours.rw</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 rudasingwatours. Rwanda Polytechnic – Musanze College.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" style="max-width:680px;"><button class="modal-close" id="modalClose"><i
+          class="fas fa-times"></i></button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
